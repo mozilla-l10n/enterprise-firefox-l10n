@@ -140,6 +140,7 @@
     "felt-browser-error-launch-failure",
     "felt-error-primary-secret",
     "felt-error-sdr-token-unlock-failed",
+    "felt-error-invalid-login-source",
     "felt-browser-info-console-forced-logout",
     "felt-browser-error-connection2",
     "felt-browser-error-no-network",
