@@ -179,3 +179,7 @@ data-collection-backlogged-crash-reports-enterprise =
 # Title of the Terms of Use modal shown at first run.
 # Variant of preonboarding-title (preonboarding.ftl).
 preonboarding-enterprise-title = Willkommen bei { -brand-short-name }
+# Subtitle of the Terms of Use modal shown at first run.
+# Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
+# about sending data to Mozilla, since data collection is managed by the organization.
+preonboarding-enterprise-subtitle = Wenn Sie fortfahren, stimmen Sie den Nutzungsbedingungen von { -brand-product-name } und unserem Datenschutzhinweis zu. Weitere Informationen zu den Datenrichtlinien Ihrer Organisation erhalten Sie von Ihrer Administration.
