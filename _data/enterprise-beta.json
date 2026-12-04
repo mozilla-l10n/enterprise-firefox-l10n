@@ -115,7 +115,9 @@
     "fp-neterror-access-connector-error-contact-admin",
     "contentanalysis-admin-message-label",
     "data-collection-enterprise",
-    "data-collection-backlogged-crash-reports-enterprise"
+    "data-collection-backlogged-crash-reports-enterprise",
+    "preonboarding-enterprise-title",
+    "preonboarding-enterprise-subtitle"
   ],
   "en-US/toolkit/toolkit/enterprise/felt.ftl": [
     "felt-window-title",
@@ -138,6 +140,7 @@
     "felt-browser-error-launch-failure",
     "felt-error-primary-secret",
     "felt-error-sdr-token-unlock-failed",
+    "felt-error-invalid-login-source",
     "felt-browser-info-console-forced-logout",
     "felt-browser-error-connection2",
     "felt-browser-error-no-network",
