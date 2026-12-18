@@ -4,6 +4,8 @@
 
 # Access Connector is an Enterprise feature name and must not be translated.
 -enterprise-feature-access-connector = Access Connector
+# Lockdown Mode is an Enterprise feature name and must not be translated.
+-enterprise-feature-lockdown-mode = Lockdown Mode
 # Shown in the About dialog on enterprise builds.
 aboutdialog-managed-notice = Your browser is being managed by your organization.
 # Shown in the About dialog on enterprise nightly builds.
@@ -148,6 +150,9 @@ lockdown-mode-button =
     .tooltiptext = Viewing with restrictions
 lockdown-mode-popup-header = Viewing with restrictions applied
 lockdown-mode-popup-message = You’re viewing this page with extra security protections applied by your organization. Some features may be limited to help reduce security risks.
+lockdown-mode-details-label = { -enterprise-feature-lockdown-mode } protections
+lockdown-mode-details-header =
+    .title = { -enterprise-feature-lockdown-mode } protections
 access-connector-button =
     .aria-label = { -enterprise-feature-access-connector } enabled
     .tooltiptext = { -enterprise-feature-access-connector } enabled
@@ -187,3 +192,13 @@ preonboarding-enterprise-title = Welcome to { -brand-short-name }
 # Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
 # about sending data to Mozilla, since data collection is managed by the organization.
 preonboarding-enterprise-subtitle = By continuing, you agree to the { -brand-product-name } Terms of Use and our Privacy Notice. Contact your administrator to learn more about your organization’s data policies.
+
+## Descriptions of the site protections applied by the organization. Each is
+## shown beneath the name of the enterprise policy that enables it
+## (HttpsOnly, DisableServiceWorkers, Container, DisableJit), which is not
+## localized.
+
+lockdown-mode-protection-https-only = Loads this site only over HTTPS; insecure pages won’t load.
+lockdown-mode-protection-disable-service-workers = Stops background tasks, such as push notifications and offline use.
+lockdown-mode-protection-container = Keeps this site’s cookies and logins separate from other tabs.
+lockdown-mode-protection-disable-jit = Turns off JavaScript speed optimizations; complex sites may run slower.
