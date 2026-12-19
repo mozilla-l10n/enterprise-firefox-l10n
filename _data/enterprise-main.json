@@ -140,6 +140,8 @@
     "felt-version-nightly",
     "felt-version",
     "felt-urlbar-web-authn-anchor",
+    "felt-signing-out-status",
+    "felt-signing-out-details",
     "felt-browser-error-sso-timeout2",
     "felt-browser-error-token-refresh-failed",
     "felt-browser-error-session-interrupted",
