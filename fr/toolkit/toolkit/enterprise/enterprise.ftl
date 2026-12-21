@@ -200,3 +200,5 @@ preonboarding-enterprise-subtitle = En poursuivant, vous acceptez les Conditions
 
 lockdown-mode-protection-https-only = Charge ce site uniquement via HTTPS ; les pages non sécurisées ne sont pas chargées.
 lockdown-mode-protection-disable-service-workers = Désactive les tâches en arrière-plan, comme les notifications push et l’utilisation hors connexion.
+lockdown-mode-protection-container = Isole les cookies et les identifiants de ce site de ceux des autres onglets.
+lockdown-mode-protection-disable-jit = Désactive les optimisations des performances de JavaScript ; les sites complexes peuvent fonctionner plus lentement.
