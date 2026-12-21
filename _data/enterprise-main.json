@@ -124,7 +124,15 @@
     "data-collection-enterprise",
     "data-collection-backlogged-crash-reports-enterprise",
     "preonboarding-enterprise-title",
-    "preonboarding-enterprise-subtitle"
+    "preonboarding-enterprise-subtitle",
+    "contentanalysis-clipboard-copy-warn-replacement",
+    "content-analysis-indicator-local-copy-tooltip",
+    "content-analysis-local-copy-status-pending",
+    "content-analysis-local-copy-status-warn",
+    "content-analysis-local-copy-status-blocked",
+    "content-analysis-local-copy-formatted-content",
+    "content-analysis-local-copy-source",
+    "content-analysis-local-copy-release-button"
   ],
   "en-US/toolkit/toolkit/enterprise/felt.ftl": [
     "felt-window-title",
