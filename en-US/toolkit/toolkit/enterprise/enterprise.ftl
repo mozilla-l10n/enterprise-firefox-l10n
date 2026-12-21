@@ -197,20 +197,6 @@ preonboarding-enterprise-subtitle = By continuing, you agree to the { -brand-pro
 # prevention panel (content-analysis-panel-title2 in browser.ftl) or it is
 # superseded.
 contentanalysis-clipboard-copy-warn-replacement = Your organization’s data protection software flagged this content. To use it anyway, open the DLP panel in { -brand-short-name } and choose Release.
-# Tooltip (and accessible name) for the content analysis indicator while it has a dot
-# because something the user copied is being kept inside the browser instead of on the
-# system clipboard.
-# Variables:
-#   $agentName (String): The name of the DLP agent that is connected
-#   $state (String): "pending" while the DLP agent is checking the copy, "warn" if it
-#     flagged the copy (the user can release it from the panel), or "blocked"
-content-analysis-indicator-local-copy-tooltip =
-    .tooltiptext =
-        { $state ->
-            [pending] Data Loss Prevention (DLP) by { $agentName } is checking what you copied. Click for more info.
-            [warn] Data Loss Prevention (DLP) by { $agentName } flagged what you copied. Click to review or release it.
-           *[blocked] Data Loss Prevention (DLP) by { $agentName } blocked what you copied. Click for more info.
-        }
 content-analysis-local-copy-status-pending = Checking what you copied. You can paste it in the tab you copied it from in the meantime.
 content-analysis-local-copy-status-warn = Your organization only allows this content where it was copied from. To use it in another tab or another app, release it to your clipboard below.
 content-analysis-local-copy-status-blocked = Your organization only allows this content where it was copied from. Pasting it into another tab or another app gives a message instead of the text.
