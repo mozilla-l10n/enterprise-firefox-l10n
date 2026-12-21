@@ -223,6 +223,23 @@ content-analysis-local-copy-source = Copied from { $host }
 content-analysis-local-copy-release-button =
     .label = Release
 
+## The content-analysis-indicator-local-copy-* strings are the tooltip (and
+## accessible name) for the content analysis indicator while it has a dot
+## because something the user copied is being kept inside the browser instead
+## of on the system clipboard.
+## Variables:
+##   $agentName (String): The name of the DLP agent that is connected
+
+# Shown while the DLP agent is checking the copy.
+content-analysis-indicator-local-copy-pending-tooltip =
+    .tooltiptext = Data Loss Prevention (DLP) by { $agentName } is checking what you copied. Click for more info.
+# Shown when the DLP agent flagged the copy; the user can release it from the panel.
+content-analysis-indicator-local-copy-warn-tooltip =
+    .tooltiptext = Data Loss Prevention (DLP) by { $agentName } flagged what you copied. Click to review or release it.
+# Shown when the DLP agent blocked the copy.
+content-analysis-indicator-local-copy-blocked-tooltip =
+    .tooltiptext = Data Loss Prevention (DLP) by { $agentName } blocked what you copied. Click for more info.
+
 ## Descriptions of the site protections applied by the organization. Each is
 ## shown beneath the name of the enterprise policy that enables it
 ## (HttpsOnly, DisableServiceWorkers, Container, DisableJit), which is not
