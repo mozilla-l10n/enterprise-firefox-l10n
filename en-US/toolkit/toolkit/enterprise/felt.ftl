@@ -40,6 +40,8 @@ felt-version = { $version }
 # in our felt.xhtml
 felt-urlbar-web-authn-anchor =
     .tooltiptext = Open Web Authentication panel
+felt-signing-out-status = Signing you out…
+felt-signing-out-details = This can take longer on a slow connection. You can sign in again once it’s done.
 
 ## Error details when launching the browser crashes
 

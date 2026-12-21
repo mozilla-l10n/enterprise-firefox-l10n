@@ -124,7 +124,17 @@
     "data-collection-enterprise",
     "data-collection-backlogged-crash-reports-enterprise",
     "preonboarding-enterprise-title",
-    "preonboarding-enterprise-subtitle"
+    "preonboarding-enterprise-subtitle",
+    "contentanalysis-clipboard-copy-warn-replacement",
+    "content-analysis-indicator-local-copy-pending-tooltip",
+    "content-analysis-indicator-local-copy-warn-tooltip",
+    "content-analysis-indicator-local-copy-blocked-tooltip",
+    "content-analysis-local-copy-status-pending",
+    "content-analysis-local-copy-status-warn",
+    "content-analysis-local-copy-status-blocked",
+    "content-analysis-local-copy-formatted-content",
+    "content-analysis-local-copy-source",
+    "content-analysis-local-copy-release-button"
   ],
   "en-US/toolkit/toolkit/enterprise/felt.ftl": [
     "felt-window-title",
@@ -140,6 +150,8 @@
     "felt-version-nightly",
     "felt-version",
     "felt-urlbar-web-authn-anchor",
+    "felt-signing-out-status",
+    "felt-signing-out-details",
     "felt-browser-error-sso-timeout2",
     "felt-browser-error-token-refresh-failed",
     "felt-browser-error-session-interrupted",
